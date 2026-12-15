@@ -1,0 +1,49 @@
+/* BEFORE: desktop-only styles. Everything uses fixed pixel widths. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #3b2a20;
+  background: #faf5ef;
+}
+
+.wrapper { width: 1200px; margin: 0 auto; }
+
+.header {
+  width: 1200px;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo { font-size: 30px; font-weight: 700; color: #6f4e37; }
+.nav a { margin-left: 30px; text-decoration: none; color: #3b2a20; font-size: 18px; }
+
+.hero { position: relative; width: 1200px; height: 520px; }
+.hero img { width: 1200px; height: 520px; object-fit: cover; border-radius: 12px; }
+.hero-text {
+  position: absolute; top: 150px; left: 60px; width: 560px; color: #fff;
+}
+.hero-text h1 { font-size: 56px; line-height: 1.15; margin-bottom: 16px; }
+.hero-text p { font-size: 20px; margin-bottom: 24px; }
+.btn { display: inline-block; background: #c68642; color: #fff; padding: 14px 36px;
+       border-radius: 8px; text-decoration: none; font-weight: 600; }
+
+.section { width: 1200px; padding: 60px 0 0; }
+.section h2 { font-size: 36px; text-align: center; margin-bottom: 30px; }
+
+.columns { display: flex; justify-content: space-between; }
+.col { width: 380px; background: #fff; padding: 30px; border-radius: 12px; }
+.col h3 { font-size: 24px; margin-bottom: 10px; color: #6f4e37; }
+.col span { display: block; margin-top: 14px; font-weight: 700; color: #c68642; }
+
+.gallery { display: flex; justify-content: space-between; }
+.gallery img { width: 380px; height: 285px; object-fit: cover; border-radius: 12px; }
+
+.footer {
+  width: 1200px; margin-top: 60px; padding: 40px;
+  background: #3b2a20; color: #f3e6d8;
+  display: flex; justify-content: space-between; border-radius: 12px 12px 0 0;
+}
+.footer-col { width: 320px; }
+.footer-col h4 { font-size: 20px; margin-bottom: 8px; }
